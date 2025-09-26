@@ -1,0 +1,16 @@
+button.i18n {
+  display: inline-flex;
+  align-items: center;
+  line-height: 1;
+}
+
+@media (max-width: 767px) {
+  .hidden.md\\:flex {
+    display: none !important;
+  }
+}
+
+header {
+  position: relative;
+  z-index: 1000;
+}
